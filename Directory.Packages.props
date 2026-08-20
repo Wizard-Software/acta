@@ -54,7 +54,7 @@
     <PackageVersion Include="Npgsql" Version="10.0.3" />
     <!-- Test stack (Feature 7, task 7.1): real PostgreSQL via Testcontainers for the integration
          and coordination suites (ADR-013). Test projects only, never referenced by src/. -->
-    <PackageVersion Include="Testcontainers.PostgreSql" Version="4.13.0" />
+    <PackageVersion Include="Testcontainers.PostgreSql" Version="4.14.0" />
   </ItemGroup>
 
 </Project>
